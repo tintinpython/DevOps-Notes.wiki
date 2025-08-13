@@ -282,6 +282,16 @@ Login with:
 ```
 
 ---
+Prometheus-on-eks project. You can copy these directly into your GitHub repo or local workspace.
+
+All files are attached to this page
+
+Once you create the folder structure do execute below steps
+
+- Run terraform init in each module folder.
+- Apply EKS first (terraform apply in eks/), then Prometheus (terraform apply in prometheus/).
+- Use kubectl get svc -n monitoring to verify Grafana and Prometheus services.
+
 
 
 
