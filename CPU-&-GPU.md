@@ -35,6 +35,9 @@ Memory Access | Optimized for cache locality | Optimized for bandwidth and throu
 <hr />
 
 
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/900067ee-5058-45f0-8b28-76e795d7ecb5" />
+
+
 This diagram clearly shows how CPUs are optimized for **sequential processing** with fewer powerful cores, while GPUs excel at **parallel processing** with many lightweight cores. Perfect for understanding why GPUs dominate in tasks like deep learning, rendering, and scientific computing.
 
 Would you like a follow-up diagram showing how GPUs accelerate neural network training or matrix operations?
