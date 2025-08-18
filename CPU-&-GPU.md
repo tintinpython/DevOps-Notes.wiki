@@ -33,5 +33,8 @@ Memory Access | Optimized for cache locality | Optimized for bandwidth and throu
 <li><strong>GPU</strong>: Like a team of line cooks preparing hundreds of identical dishes at once — fast, parallel, and scalable.</li>
 </ul>
 <hr />
-<p>Would you like a visual diagram comparing CPU and GPU architecture, or a breakdown of how GPUs accelerate deep learning workloads?</p>
-<!--EndFragment --></BODY></HTML>
+
+
+This diagram clearly shows how CPUs are optimized for **sequential processing** with fewer powerful cores, while GPUs excel at **parallel processing** with many lightweight cores. Perfect for understanding why GPUs dominate in tasks like deep learning, rendering, and scientific computing.
+
+Would you like a follow-up diagram showing how GPUs accelerate neural network training or matrix operations?
