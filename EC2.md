@@ -34,12 +34,3 @@ User Data (Optional) | Bootstrap script to run on first launch (e.g., install pa
 </ol>
 <p>Once launched, you can connect via SSH (Linux) or RDP (Windows) using the key pair.</p>
 <hr />
-<h3>🔧 Nitin’s Twist</h3>
-<p>You could:</p>
-<ul>
-<li>Use <strong>Terraform</strong> to automate EC2 provisioning across dev/staging/prod.</li>
-<li>Add <strong>cloud-init scripts</strong> in <code>user_data</code> to configure audit tools or install packages.</li>
-<li>Integrate EC2 with <strong>IAM roles</strong>, <strong>GuardDuty</strong>, and <strong>Security Hub</strong> for secure, observable deployments.</li>
-</ul>
-<p>Want help scaffolding a reusable Terraform module for EC2 with tagging, logging, and bootstrap scripts? I’d love to help you build it.</p>
-<!--EndFragment --></BODY></HTML>
