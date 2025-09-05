@@ -98,7 +98,6 @@ Best For | Data pipelines, cleaning, integration | Ad-hoc analysis, quick insigh
 </ul>
 <p>👉 They actually <strong>work best together</strong> — Glue creates the Data Catalog + transforms raw data → Athena queries it instantly.</p>
 <hr>
-<p>Do you want me to also explain how <strong>Glue + Athena + Redshift</strong> fit together in a modern <strong>data lake architecture</strong> (step-by-step flow)?</p></body></html><!--EndFragment-->
 </body>
 </html>
 
