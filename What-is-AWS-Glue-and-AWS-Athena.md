@@ -1,8 +1,3 @@
-Perfect — let’s connect the dots. 🚀
-Here’s how **AWS Glue, Athena, and Redshift** fit together in a **modern data lake architecture** on AWS:
-
----
-
 ## 🏗️ Step-by-Step Flow
 
 ### 1️⃣ **Raw Data Landing in S3**
