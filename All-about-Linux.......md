@@ -1,4 +1,4 @@
-<HTML><HEAD></HEAD><BODY><!--StartFragment --><p>Absolutely, Nitin — here’s a <strong>comprehensive Linux fundamentals guide</strong> tailored for your DevOps and security mindset. It covers everything from the <strong>boot process</strong> to <strong>file permissions</strong>, <strong>filesystem hierarchy</strong>, <strong>essential config files</strong>, <strong>core commands</strong> (<code>find</code>, <code>awk</code>, <code>sed</code>), and <strong>bash scripting</strong>, plus <strong>interview questions</strong> to sharpen your edge.</p>
+<HTML><HEAD></HEAD><BODY><!--StartFragment --><p>
 <hr />
 <h2>🧠 Linux Fundamentals for DevOps &amp; Security</h2>
 <h3>🔥 1. Boot Process Overview</h3>
