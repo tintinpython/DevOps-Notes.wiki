@@ -242,3 +242,7 @@ find | Search files | find /var -name "*.log"
 <hr />
 <p>Want this turned into a printable cheat sheet or visual mind-map for interview prep? I can scaffold that next.</p>
 <!--EndFragment --></BODY></HTML>
+
+https://github.com/nediazla/LinuxFundamentals
+https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide
+
