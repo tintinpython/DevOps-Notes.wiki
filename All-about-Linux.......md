@@ -213,4 +213,32 @@ done
 
 ---
 
-Want this turned into a mind-map or cheat sheet for interview prep? I can scaffold that next.
+<HTML><HEAD></HEAD><BODY><!--StartFragment --><p>Absolutely, Nitin — here’s a <strong>DevOps-ready cheat sheet</strong> of essential Linux commands, tailored for your infrastructure and audit workflows. These commands cover <strong>file operations</strong>, <strong>system monitoring</strong>, <strong>networking</strong>, <strong>permissions</strong>, and <strong>debugging</strong>, with syntax and examples you can plug into scripts or use interactively.</p>
+<hr />
+<h2>🧠 Linux Command Cheat Sheet</h2>
+<h3>📁 File &amp; Directory Operations</h3>
+
+Command | Description | Example
+-- | -- | --
+cp | Copy files/directories | cp file.txt /backup/
+mv | Move or rename | mv old.txt new.txt
+rm | Remove files/directories | rm -rf /tmp/logs/
+ls | List contents | ls -l /var/log
+cat | View file contents | cat /etc/passwd
+touch | Create empty file | touch newfile.txt
+mkdir | Create directory | mkdir -p /data/archive
+find | Search files | find /var -name "*.log"
+
+
+<hr />
+<h3>🧠 Bonus Interview Questions</h3>
+<ul>
+<li>How does <code>strace</code> help in debugging a failed binary?</li>
+<li>What’s the difference between <code>chroot</code> and a container?</li>
+<li>How do you recursively change ownership of a directory?</li>
+<li>How would you find and delete files older than 30 days?</li>
+<li>What’s the difference between <code>ps aux</code> and <code>top</code>?</li>
+</ul>
+<hr />
+<p>Want this turned into a printable cheat sheet or visual mind-map for interview prep? I can scaffold that next.</p>
+<!--EndFragment --></BODY></HTML>
