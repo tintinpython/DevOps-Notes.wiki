@@ -246,3 +246,114 @@ find | Search files | find /var -name "*.log"
 https://github.com/nediazla/LinuxFundamentals
 https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide
 
+--------------------------------------------------------------------------------------------------
+
+Setting up **Apache on Kali Linux** for web application cyber practice is a great way to simulate real-world attack surfaces, test exploits, or host vulnerable apps like DVWA or Mutillidae. Here's a step-by-step guide to get you started, with video tutorials embedded to walk you through each phase visually.
+
+---
+
+## 🧱 Step-by-Step Apache Setup on Kali Linux
+
+### 🔧 1. Install Apache2
+
+```bash
+sudo apt update
+sudo apt install apache2
+```
+
+This installs the Apache HTTP server and its dependencies. You can verify the installation with:
+
+```bash
+apache2 -v
+```
+
+Watch [[Apache2 Setup on Kali Linux 2023 | Installation and Hosting ...](https://www.youtube.com/watch?v=dj6XaqJD9kM)](https://www.youtube.com/watch?v=dj6XaqJD9kM) for a full walkthrough of installation and hosting basics.
+
+---
+
+### 🚀 2. Start and Enable Apache
+
+```bash
+sudo systemctl start apache2
+sudo systemctl enable apache2
+```
+
+To check status:
+
+```bash
+sudo systemctl status apache2
+```
+
+[[How to Start APACHE2 WEB SERVER on Kali Linux](https://www.youtube.com/watch?v=X5lKVUIxy5o)](https://www.youtube.com/watch?v=X5lKVUIxy5o) shows how to start the service and verify it's running.
+
+---
+
+### 🧪 3. Test Apache Locally
+
+Open your browser and go to:
+
+```
+http://localhost
+```
+
+You should see the default Apache welcome page. If not, check firewall settings or port conflicts.
+
+[[How to Install and Start Apache2 Server in Kali Linux | Kali ...](https://m.youtube.com/watch?v=l6de3crYv_k)](https://m.youtube.com/watch?v=l6de3crYv_k) demonstrates this initial test and troubleshooting tips.
+
+---
+
+### 🧨 4. Host a Custom or Vulnerable Web App
+
+Place your web app files in:
+
+```bash
+/var/www/html/
+```
+
+Example:
+
+```bash
+sudo cp -r /path/to/dvwa /var/www/html/dvwa
+```
+
+Set proper permissions:
+
+```bash
+sudo chown -R www-data:www-data /var/www/html/dvwa
+sudo chmod -R 755 /var/www/html/dvwa
+```
+
+To simulate phishing or host fake sites for red team practice, check out [[Host Fake Websites with Apache2 on Kali Linux | Secrets for ...](https://www.youtube.com/watch?v=MS0akAH-QgU)](https://www.youtube.com/watch?v=MS0akAH-QgU) — it walks through setting up deceptive pages and redirect logic.
+
+---
+
+### 🔐 5. Enable User Directories (Optional)
+
+To allow URLs like `http://localhost/~username`, enable `userdir`:
+
+```bash
+sudo a2enmod userdir
+sudo systemctl restart apache2
+```
+
+Create a `public_html` folder in your home directory and drop an `index.html` inside.
+
+---
+
+### 🧠 6. Practice Cyber Techniques
+
+Once Apache is running, you can:
+- Deploy **DVWA**, **Mutillidae**, or **bWAPP** for vulnerability testing
+- Use **Burp Suite**, **Nikto**, or **Nmap** to scan and exploit
+- Simulate **DoS attacks** as shown in [[Learn Kali Linux Episode #64: Denial of Service (DoS) Demo ...](https://www.youtube.com/watch?v=gHkGuVb9vX8)](https://www.youtube.com/watch?v=gHkGuVb9vX8)
+
+---
+
+## 🧠 Nitin’s Edge
+
+You could:
+- Script Apache setup and app deployment using Bash for repeatable lab environments
+- Integrate with **iptables** or **fail2ban** to simulate defense mechanisms
+- Build a **mind-map** of Apache modules, config files, and attack vectors for team training
+
+Want help scaffolding a vulnerable app deployment or visualizing Apache’s role in a red team lab? I can diagram it next.
