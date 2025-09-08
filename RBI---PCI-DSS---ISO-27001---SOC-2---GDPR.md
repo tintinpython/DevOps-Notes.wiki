@@ -44,12 +44,5 @@ GDPR | EU regulation for personal data protection and privacy rights | Any org h
 <li>Heavy penalties for non-compliance (up to 4% of global revenue)</li>
 </ul>
 <hr />
-<h2>🧠 Nitin’s Edge</h2>
-<p>You could:</p>
-<ul>
-<li>Build a <strong>Terraform-based compliance baseline</strong> for ISO 27001 or SOC 2</li>
-<li>Automate <strong>PCI DSS checks</strong> for encryption, logging, and access control</li>
-<li>Script <strong>RBI-aligned audit reports</strong> for digital payment systems</li>
-<li>Visualize <strong>GDPR data flows</strong> and consent mechanisms in a mind-map</li>
 </ul>
 <!--EndFragment --></BODY></HTML>
