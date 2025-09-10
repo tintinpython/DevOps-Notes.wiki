@@ -167,4 +167,26 @@ Use `df -h`, `lsblk`, and `mount` to inspect disks and mounts.
 
 ---
 
-Would you like this scaffolded into a **hands-on lab**, **interactive quiz**, or a **visual mind-map** for your cyber lab? I can also help you build a boot process visualizer or cheat sheet for team training.
+Find command examples:
+-----------------------------
+
+<HTML><HEAD></HEAD><BODY><!--StartFragment --><p>Absolutely, Nitin. The <code>find</code> command is a powerhouse for file discovery, automation, and security auditing in Linux. Here's a curated set of <strong>practical examples</strong>, grouped by use case, to help you wield it like a pro:</p>
+<hr />
+<h2>🔍 Basic File Search</h2>
+
+Task | Command
+-- | --
+Find by exact name | find /path -name "filename.txt"
+Case-insensitive search | find /path -iname "filename.txt"
+Find all .log files | find /var/log -type f -name "*.log"
+Find all directories named config | find /etc -type d -name "config"
+
+
+<hr />
+<h2>🔐 Security Audit Toolkit</h2>
+<p>Here’s a one-liner to find all files with special permissions:</p>
+<pre><code class="language-bash">find / \( -perm -4000 -o -perm -2000 -o -perm -1000 \) -exec ls -ld {} \;
+</code></pre>
+<hr />
+<p>Would you like a modular wrapper script that logs these findings into a compliance report or visualizes them for team training? I can tailor it for your Kali lab or cloud audit workflows.</p>
+<!--EndFragment --></BODY></HTML>
