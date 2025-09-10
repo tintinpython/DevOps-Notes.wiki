@@ -255,5 +255,26 @@ find / \( -perm -4000 -o -perm -2000 -o -perm -1000 \) -exec ls -ld {} \;
 ```
 
 ---
+ Different ls command
+----------------------------
 
-Would you like a modular wrapper script that logs these findings into a compliance report or visualizes them for team training? I can tailor it for your Kali lab or cloud audit workflows.
+
+<HTML><HEAD></HEAD><BODY><!--StartFragment --><p>Great ask, Nitin. The <code>ls</code> command is deceptively simple but incredibly powerful when paired with the right options. Here's a categorized cheat sheet of <strong>essential <code>ls</code> variants</strong> for Linux file inspection, auditing, and scripting:</p>
+<hr />
+<h2>📦 Basic Listing</h2>
+
+Command | Description
+-- | --
+ls | List files in current directory
+ls /path/to/dir | List files in a specific directory
+ls -1 | One file per line (great for scripting)
+
+
+<hr />
+<h2>🧠 Bonus: Combine with <code>find</code> or <code>watch</code></h2>
+<pre><code class="language-bash">watch -n 5 'ls -lh /var/log'     # Monitor log file growth
+find /etc -name &quot;*.conf&quot; -exec ls -l {} \;  # Audit config files
+</code></pre>
+<hr />
+<p>Would you like a visual mind-map or a modular script that wraps these into an interactive CLI tool for your Kali lab or audit toolkit? I can also help you alias these for faster recall.</p>
+<!--EndFragment --></BODY></HTML>
