@@ -188,5 +188,72 @@ Find all directories named config | find /etc -type d -name "config"
 <pre><code class="language-bash">find / \( -perm -4000 -o -perm -2000 -o -perm -1000 \) -exec ls -ld {} \;
 </code></pre>
 <hr />
-<p>Would you like a modular wrapper script that logs these findings into a compliance report or visualizes them for team training? I can tailor it for your Kali lab or cloud audit workflows.</p>
 <!--EndFragment --></BODY></HTML>
+
+Absolutely, Nitin. The `find` command is a powerhouse for file discovery, automation, and security auditing in Linux. Here's a curated set of **practical examples**, grouped by use case, to help you wield it like a pro:
+
+---
+
+## 🔍 Basic File Search
+
+| Task | Command |
+|------|---------|
+| Find by exact name | `find /path -name "filename.txt"` |
+| Case-insensitive search | `find /path -iname "filename.txt"` |
+| Find all `.log` files | `find /var/log -type f -name "*.log"` |
+| Find all directories named `config` | `find /etc -type d -name "config"` |
+
+---
+
+## 🛡️ Permission & Ownership Checks
+
+| Task | Command |
+|------|---------|
+| Find files with 777 permissions | `find / -type f -perm 0777` |
+| Find files owned by user `nitin` | `find /home -user nitin` |
+| Find files with SetUID bit | `find / -perm -4000 -type f` |
+| Find files with SetGID bit | `find / -perm -2000 -type f` |
+| Find sticky bit directories | `find / -type d -perm -1000` |
+
+---
+
+## 📅 Time-Based Search
+
+| Task | Command |
+|------|---------|
+| Modified in last 7 days | `find /var/log -mtime -7` |
+| Accessed more than 30 days ago | `find /home -atime +30` |
+| Changed in last 1 hour | `find /etc -cmin -60` |
+
+---
+
+## 📦 Size-Based Search
+
+| Task | Command |
+|------|---------|
+| Files larger than 100MB | `find / -type f -size +100M` |
+| Files smaller than 1KB | `find /tmp -type f -size -1k` |
+
+---
+
+## 🧪 Advanced Actions
+
+| Task | Command |
+|------|---------|
+| Delete `.tmp` files | `find /tmp -type f -name "*.tmp" -exec rm {} \;` |
+| List empty files or dirs | `find / -empty` |
+| Count matching files | `find /var/log -type f -name "*.log" | wc -l` |
+| Archive found files | `find /data -type f -name "*.csv" -exec tar -rvf archive.tar {} \;` |
+
+---
+
+## 🔐 Security Audit Toolkit
+
+Here’s a one-liner to find all files with special permissions:
+```bash
+find / \( -perm -4000 -o -perm -2000 -o -perm -1000 \) -exec ls -ld {} \;
+```
+
+---
+
+Would you like a modular wrapper script that logs these findings into a compliance report or visualizes them for team training? I can tailor it for your Kali lab or cloud audit workflows.
