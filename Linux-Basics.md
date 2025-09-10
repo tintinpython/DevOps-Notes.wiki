@@ -15,6 +15,8 @@ Absolutely, Nitin. Here's a **modular Linux fundamentals guide** with a special 
 🔍 Use `dmesg`, `journalctl`, and `systemctl` to inspect boot logs and service states.
 <img width="696" height="893" alt="image" src="https://github.com/user-attachments/assets/76084e3c-a99d-4ec7-868b-3ef0afe2d5e0" />
 
+https://github.com/tintinpython/DevOps-Notes/wiki/Linux-Boot-Process
+
 ---
 
 ## 🧠 2. Essential Linux Commands
