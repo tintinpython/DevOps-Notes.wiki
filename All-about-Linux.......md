@@ -357,3 +357,45 @@ You could:
 - Build a **mind-map** of Apache modules, config files, and attack vectors for team training
 
 Want help scaffolding a vulnerable app deployment or visualizing Apache’s role in a red team lab? I can diagram it next.
+
+
+-------------------
+
+
+
+<HTML><HEAD></HEAD><BODY><!--StartFragment --><p>Absolutely, Nitin. Here's a comprehensive, modular breakdown of <strong>Linux basics</strong>—perfect for cyber labs, team onboarding, or cheat sheet creation. I’ve organized it into digestible sections so you can plug each into your mind-maps or training docs.</p>
+<hr />
+<h2>🧠 1. Core Linux Commands</h2>
+
+Command | Purpose | Example
+-- | -- | --
+pwd | Show current directory | pwd
+ls | List files | ls -l
+cd | Change directory | cd /etc
+touch | Create empty file | touch file.txt
+cat | View file contents | cat file.txt
+cp | Copy files/directories | cp file.txt /tmp/
+mv | Move or rename | mv file.txt file_old.txt
+rm | Remove files/directories | rm -rf /tmp/test
+mkdir | Create directory | mkdir logs
+rmdir | Remove empty directory | rmdir logs
+
+
+<hr />
+<h2>📦 6. <code>cp</code> and <code>rm</code> Essentials</h2>
+<h3><code>cp</code> (Copy)</h3>
+<ul>
+<li>Basic: <code>cp file.txt /tmp/</code></li>
+<li>Recursive: <code>cp -r dir1/ dir2/</code></li>
+<li>Preserve permissions: <code>cp -a file.txt /backup/</code></li>
+</ul>
+<h3><code>rm</code> (Remove)</h3>
+<ul>
+<li>File: <code>rm file.txt</code></li>
+<li>Directory: <code>rm -r dir1/</code></li>
+<li>Force delete: <code>rm -rf /tmp/test</code></li>
+</ul>
+<p>🛑 Use caution with <code>rm -rf /</code>—it’s a system killer.</p>
+<hr />
+<p>Would you like this turned into a visual cheat sheet or interactive quiz for team training? I can also scaffold a hands-on lab with file creation, permission tweaking, and config file exploration.</p>
+<!--EndFragment --></BODY></HTML>
