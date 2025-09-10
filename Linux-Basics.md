@@ -34,7 +34,65 @@ check out this step by step boot process documentation : **https://github.com/ti
 
 ---
 
-## 🔐 3. File Permissions
+## 🔐 3. File Types and Permissions
+
+Absolutely, Nitin. Let’s expand the Linux file types overview to include **special attributes** like **soft links**, **hard links**, and **SetUID/SetGID**—which are crucial for security audits, privilege escalation checks, and forensic analysis.
+
+---
+
+## 🧷 Extended Linux File Types & Attributes
+
+### 🔗 1. **Soft Link (Symbolic Link)**
+- **Type**: `l` in `ls -l`
+- **Purpose**: Points to another file or directory by path.
+- **Behavior**: Breaks if the target is moved or deleted.
+- **Create**: `ln -s target linkname`
+- **Audit Tip**: Use `find / -type l -ls` to list all symlinks.
+
+---
+
+### 🧱 2. **Hard Link**
+- **Type**: `-` (same as regular file, but shares inode)
+- **Purpose**: Multiple filenames pointing to the same inode.
+- **Behavior**: Survives deletion of original file.
+- **Create**: `ln target linkname`
+- **Audit Tip**: Use `ls -li` to compare inode numbers.
+
+---
+
+### 🛡️ 3. **SetUID Files**
+- **Type**: Regular file (`-`) with `s` in user execute bit.
+- **Purpose**: Executes with the file owner's privileges (often root).
+- **Example**: `/usr/bin/passwd`
+- **Detect**: `find / -perm -4000 -type f -exec ls -l {} \;`
+- **Security Note**: Can be exploited for privilege escalation if misconfigured.
+
+---
+
+### 🛡️ 4. **SetGID Files**
+- **Type**: Regular file (`-`) or directory (`d`) with `s` in group execute bit.
+- **Purpose**: Executes with the group’s privileges or enforces group ownership in directories.
+- **Detect**: `find / -perm -2000 -exec ls -ld {} \;`
+- **Example**: `/usr/bin/write`, `/var/mail/`
+- **Security Note**: Useful for shared directories, but risky if applied to executables.
+
+---
+
+### 🧵 5. **Sticky Bit**
+- **Type**: Directory (`d`) with `t` in others' execute bit.
+- **Purpose**: Restricts file deletion to the owner (e.g., `/tmp`)
+- **Detect**: `find / -type d -perm -1000`
+- **Security Note**: Prevents users from deleting others’ files in shared spaces.
+
+---
+
+### 🧪 Bonus: Combine File Type + Permission Audit
+
+Here’s a one-liner to find all files with special permissions:
+```bash
+find / \( -perm -4000 -o -perm -2000 -o -perm -1000 \) -exec ls -ld {} \;
+``
+
 
 Linux uses a **three-tier permission model**: Owner, Group, Others.
 
