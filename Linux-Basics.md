@@ -13,6 +13,7 @@ Absolutely, Nitin. Here's a **modular Linux fundamentals guide** with a special 
 | **Login** | Presents login prompt or GUI (via `getty`, `lightdm`, etc.) |
 
 🔍 Use `dmesg`, `journalctl`, and `systemctl` to inspect boot logs and service states.
+<img width="696" height="893" alt="image" src="https://github.com/user-attachments/assets/76084e3c-a99d-4ec7-868b-3ef0afe2d5e0" />
 
 ---
 
